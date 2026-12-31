@@ -4,7 +4,7 @@
 
 Project Title: Barangay Online Document & ID Request System
 
-- Developer(s) _<Eliseo Miguel A. Catalan>_
+- Developer(s) _<Eliseo Miguel A. Catalan(s)>
 - Section: _<BSIT 3-B>_
 - Project Type: Web-Based Prototype
 
